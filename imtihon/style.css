@@ -1,0 +1,67 @@
+h1{
+    text-align: center;
+    border: 4px solid red;
+    background-color: aquamarine;
+    border-radius: 20px;
+}
+.ghj{
+    color: red;
+}
+.asdf{
+   color: green;
+}.q2{
+    color: red;
+}
+.q3{
+    color: yellow;
+}
+.q4{
+    color: green;
+}
+.q5{
+  color: gray   ;
+}
+th,
+td {
+  border: 1px solid black;
+}
+.tesla{
+    background-color: yellow;
+}
+table {
+  border: 1px solid black;
+  border-collapse: collapse;
+  width: 60%;
+  text-align: center;
+}
+
+
+
+.big {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  width: 100%;
+}
+
+.item {
+  width: 45%;
+}
+.umid{
+    background-color: green;
+}
+tr{
+    background-color: red;
+}
+td{
+    background-color: blueviolet;
+}
+button{
+    background-color: rgb(118, 216, 5);
+    width: 15%;
+    border:none;
+}
+img{
+    height: 100%;
+    width: 48%;
+}
